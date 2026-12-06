@@ -20,6 +20,8 @@ Use this as a **checklist on every idea**: count the success patterns it uses, a
 | S10 | **Meta churn + rare-item trading** keeps a grind fresh | Blox Fruits fruit meta, Adopt Me |
 | S11 | **Theft with counterplay** (lock timers, slowed thief, return on hit) | Steal a Brainrot |
 | S12 | **A clear goal with an open method** | 99 Nights (survive 99 nights, any strategy) |
+| S13 | **Juicy feedback on the core action** (hit effects, dice roll, hatch reveal, big/golden results) | Snipe For Animals grew to ~160K in 3 weeks with no real ads; the user credits the effects [C] |
+| S14 | **A title that says the whole game** | Steal An Egg, Snipe For Animals, Lifeguard Sim, Build a Phone Empire: no guessing what you do |
 
 ## Failure patterns (F) — every idea must answer each one that applies
 | # | Pattern | Evidence | Typical mitigation |
@@ -39,6 +41,8 @@ Use this as a **checklist on every idea**: count the success patterns it uses, a
 | F13 | **Theme expiry** (memes age) | Steal a Brainrot decline | Mechanic-first. Theme as a swappable skin/season |
 | F14 | **Sequel cannibalisation** | PSX (696) → PS99; GaG 2 slower than GaG | Update the original rather than restarting the audience |
 | F15 | **Clone window.** Copies arrive in 2–4 weeks | Cleaning wave, SaB clones, Meccha Chameleon clones | Ship fast, update weekly, build community before copies arrive |
+| F16 | **Genre mashup.** Two families glued together; steps don't cause each other | [UPD 7] Build a PC (roll parts + build + steal eggs + pets, ~950 playing, 6 Dec 2026); our rejected Drill & Defend, Throw-Build PCs, Fix Everything Broken | Pick one family from `genre-families.md`, use its native loop, twist from inside the fantasy (principle 12) |
+| F17 | **Great concept, menu-only execution** | Start an AI Company (faded); Build a ___ Empire games cap ~1K CCU with design menus | Let the player walk the office/shop and do the key action physically |
 
 ## How to read the signals
 - **High favourites + near-zero playing** = proven demand, failed retention → **opportunity** if you can name the missing return reason.

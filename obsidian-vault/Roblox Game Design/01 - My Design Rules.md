@@ -37,6 +37,8 @@ Rounds, offline earnings and unlocks. **What pushes a Roblox game isn't how long
 Anyone should understand it within seconds of playing, from young kids to teens and adults. **But it must appeal to everyone, not just 7-year-olds.** Nothing babyish, and real choices and mastery.
 > Lesson from my own game: players had to use a computer to order supplies. Most reached that stage, ran out of supplies and left. Never put a supply chain or menu between the player and the fun.
 
+**Shop-game exception (6 Dec 2026):** restocking is natural in shop builders (PC shops, stands), so it's allowed if a worker/restocker can take it over early (~5–8 min) and the first sale happens in under 30 s. Late-game depth (managers, low-end vs high-end customers) is fine because it grows the shop. It must never be a chore at the start.
+
 ## 6. Monetisation
 It should be good, but the game has to be fun enough that it doesn't look like a cash grab. Ask: *"If I were a player, what would I want or need to progress faster, get a rare item, or look cool?"*
 - Paid random items (paid eggs, spins) must list every outcome with real odds, and you must use PolicyService to block them for restricted users (e.g. under-18s in the UK and Brazil). Prefer transparent purchases.
@@ -83,3 +85,20 @@ Would most people *want* to do it even with no rewards?
 - ✅ War and nukes (ARMAGEDDON), a garden that grows in seconds (Grow a Garden), stealing, getting rare stuff, beating other players, scary survival
 - ❌ Flying a kite, herding, delivering papers: not everyone wants to do those
 - A normal activity only works if it's **exaggerated into a fantasy**
+
+## 13. HARD RULE: one genre per game, no mashups (6 Dec 2026)
+Every genre has its own natural loop. See [[17 - Genre Families and No-Mashup Rule]].
+- ✅ **Steal an Egg** works because you can't mess it up: train → steal an egg → hatch → repeat, then upgrade your training, your base (more pets) and your pets. Stealing an egg *naturally* leads to hatching it.
+- ✅ **PC shop builder:** build a basic PC → a customer buys it → better parts → better PCs → bigger areas → workers, restockers, managers → low-end vs high-end customers late game. All one genre.
+- ❌ Steal PC parts to build a PC · steal robots to run a company · throw parts into a PC that rolls a rarity. These are **two genres glued together** and add complication.
+
+**Test:** if you need two genre names to describe it, or you explain it with "...and also...", it's a mashup. Only combine genres when the result is one natural sentence that sounds good (like "Steal an Egg").
+Don't force the collector formula (verb → rarity → earns at home → one stat) onto other genres. Each genre has its own excitement: shop = rich customers and rush hours, empire = launch-day score, job sim = big server incidents.
+
+## 14. The name must be catchy and say the whole game
+You should instantly know what you're going to do, with no mistake possible:
+- **Build a Gaming PC**: you're building gaming PCs
+- **Build a PC Empire**: you're growing a company that sells PCs
+- **Steal an Egg**: you're stealing an egg
+- **Snipe for Pets**: you're sniping for pets
+- **Lifeguard Sim**: you're a lifeguard

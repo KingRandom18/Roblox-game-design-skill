@@ -1,6 +1,6 @@
 ---
 tags: [roblox, game-design, index]
-updated: 2026-11-30
+updated: 2026-12-06
 ---
 
 # Roblox Game Design — Home
@@ -8,7 +8,7 @@ updated: 2026-11-30
 Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine.
 
 ## Notes
-1. [[01 - My Design Rules]]: the 7 rules every idea must pass
+1. [[01 - My Design Rules]]: the rules every idea must pass (incl. 13: one genre, no mashups · 14: catchy, obvious name)
 2. [[02 - Market Research Nov 2026]]: what's popular and why (reverse engineered)
    - [[02a - ARMAGEDDON Teardown]]: the no-movement game that still works
 3. [[03 - Genre Saturation]]: which markets are crowded and which have gaps
@@ -25,7 +25,8 @@ Research session run on **30 Nov 2026** using the Roblox Game Opportunity Engine
 14. [[14 - Success and Failure Patterns]]: S1–S12 / F1–F15 checklist + audit of our ideas
 15. [[15 - Idea - Stampede Pups]]: ❌ rejected (repetitive, babyish, single animal)
 16. [[16 - Idea - Raid Their Base]]: build a trap base, raid others, steal their gold (78)
-17. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
+17. [[17 - Genre Families and No-Mashup Rule]]: 15 genre families, their native loops, live stats (6 Dec 2026), and the **hard no-mashup rule**
+18. [[Skill - Roblox Opportunity Engine]]: the reusable thinking process
 
 ## TL;DR
 - **Top picks:** *Roll It Home!* (80) and *Balloon Bandits!* (81). Both have Steal-An-Egg-simple loops. See [[08 - Idea - Roll It Home]] and [[11 - Idea - Balloon Bandits]].
